@@ -1,1 +1,61 @@
-/* Add styles here */
+body {
+    font-family: 'Montserrat', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #1a1a1a;
+    background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAMAAAAp4XiGAAAAA3NCSVQICAjb4U/gAAAAMFBMVEX////w8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PAe3pRxAAAAEHRSTlMAESIzRFVmd4iZqrvM3e7/dpUHhgAAAAlwSFlzAAALEwAACxMBAJqcGAAAAJNJREFUeJzt0LENxDAQA0GjIey/d/1u/7c0QZIT6aSBBNJBC+mkgQTSwT4dJBC+EAgfCISPEMgHCGQDBLJRABDkAxDyAQY5AMMcgEEOQJCHEAgQyAcIZAMEslEAEOT/ROSd/CeB9CiBeBMS9p4/cR8S8fEj3xbIeYJAfEMgXyCQDRDIPg5A8XsoHw9QyP0A3wDVjQkAIy2kPAAAAABJRU5ErkJggg==');
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    text-align: center;
+    color: #fff;
+    font-size: 3rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 2rem;
+}
+
+.number-ball {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 10px;
+    font-size: 32px;
+    font-weight: bold;
+    color: white;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.19), 0 6px 6px rgba(0,0,0,0.23);
+    transition: transform 0.3s ease;
+}
+
+.number-ball:hover {
+    transform: translateY(-10px);
+}
+
+lotto-generator button {
+    padding: 20px 40px;
+    font-size: 20px;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(45deg, #FE6B8B 30%, #FF8E53 90%);
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 3px 5px 2px rgba(255, 105, 135, .3);
+    transition: all 0.3s ease;
+}
+
+lotto-generator button:hover {
+    box-shadow: 0 5px 15px 5px rgba(255, 105, 135, .4), 0 0 0 8px rgba(255, 105, 135, 0.2);
+}
